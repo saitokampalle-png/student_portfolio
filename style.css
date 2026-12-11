@@ -1,0 +1,722 @@
+:root {
+    --bg-color: #0f172a;       /* मुख्य बॅकग्राउंड रंग (Dark) */
+    --card-color: #1e293b;     /* कार्ड्सचा रंग */
+    --main-color: #38bdf8;     /* बटन्स आणि हायलाईट रंग */
+    --text-color: #ffffff;     /* अक्षरांचा रंग */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    text-align: center;
+}
+
+/* वरचा मेनू */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: var(--card-color);
+}
+
+header h2 {
+    color: var(--main-color);
+}
+
+nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--main-color);
+}
+
+/* मुख्य भाग आणि फोटो */
+.hero {
+    padding: 60px 20px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* फोटो गोल करण्यासाठी */
+    object-fit: cover;  /* फोटो न ताणता व्यवस्थित बसण्यासाठी */
+    border: 4px solid var(--main-color);
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.hero span {
+    color: var(--main-color);
+}
+
+.hero p {
+    margin-bottom: 25px;
+    opacity: 0.8;
+}
+
+/* बटन्स */
+.hero-btns {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    background-color: var(--main-color);
+    color: #000000;
+    padding: 11px 22px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.outline-btn {
+    background-color: transparent;
+    color: var(--main-color);
+    border: 2px solid var(--main-color);
+}
+
+.btn:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+/* प्रत्येक विभाग (Section) */
+.section {
+    padding: 50px 8%;
+}
+
+.section h2 {
+    color: var(--main-color);
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* कार्ड्सची मांडणी */
+.box-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--card-color);
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: var(--main-color);
+}
+
+.card h3 {
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+
+/* प्रोजेक्ट लिंक्स बटन्स */
+.project-links {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.link-btn {
+    padding: 6px 14px;
+    border: 1px solid var(--main-color);
+    color: var(--main-color);
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.link-btn.live {
+    background-color: var(--main-color);
+    color: #000000;
+}
+
+.link-btn:hover {
+    opacity: 0.8;
+}
+
+/* पेज उघडतानाचे ॲनिमेशन */
+.animate-up {
+    animation: slideUp 1s ease;
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* फुटर */
+footer {
+    background-color: var(--card-color);
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+.footer-link {
+    color: var(--main-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+:root {
+    --bg-color: #0f172a;       /* मुख्य बॅकग्राउंड रंग (Dark) */
+    --card-color: #1e293b;     /* कार्ड्सचा रंग */
+    --main-color: #38bdf8;     /* बटन्स आणि हायलाईट रंग */
+    --text-color: #ffffff;     /* अक्षरांचा रंग */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    text-align: center;
+}
+
+/* वरचा मेनू */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: var(--card-color);
+}
+
+header h2 {
+    color: var(--main-color);
+}
+
+nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--main-color);
+}
+
+/* मुख्य भाग आणि फोटो */
+.hero {
+    padding: 60px 20px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* फोटो गोल करण्यासाठी */
+    object-fit: cover;  /* फोटो न ताणता व्यवस्थित बसण्यासाठी */
+    border: 4px solid var(--main-color);
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.hero span {
+    color: var(--main-color);
+}
+
+.hero p {
+    margin-bottom: 25px;
+    opacity: 0.8;
+}
+
+/* बटन्स */
+.hero-btns {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    background-color: var(--main-color);
+    color: #000000;
+    padding: 11px 22px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.outline-btn {
+    background-color: transparent;
+    color: var(--main-color);
+    border: 2px solid var(--main-color);
+}
+
+.btn:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+/* प्रत्येक विभाग (Section) */
+.section {
+    padding: 50px 8%;
+}
+
+.section h2 {
+    color: var(--main-color);
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* कार्ड्सची मांडणी */
+.box-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--card-color);
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: var(--main-color);
+}
+
+.card h3 {
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+
+/* प्रोजेक्ट लिंक्स बटन्स */
+.project-links {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.link-btn {
+    padding: 6px 14px;
+    border: 1px solid var(--main-color);
+    color: var(--main-color);
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.link-btn.live {
+    background-color: var(--main-color);
+    color: #000000;
+}
+
+.link-btn:hover {
+    opacity: 0.8;
+}
+
+/* पेज उघडतानाचे ॲनिमेशन */
+.animate-up {
+    animation: slideUp 1s ease;
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* फुटर */
+footer {
+    background-color: var(--card-color);
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+.footer-link {
+    color: var(--main-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+    padding: 80px 50px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-pic {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--main-color);
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.4);
+}
+
+.hero h1 {
+    font-size: 42px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .profile-pic {
+        width: 220px;
+        height: 220px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+/* ===== PREMIUM CERTIFICATE SECTION ===== */
+
+.certificate-section {
+    padding: 100px 8%;
+    background: #080d1b;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Background glow */
+
+.certificate-section::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: #6c63ff;
+    filter: blur(180px);
+    opacity: 0.15;
+    top: 10%;
+    left: -100px;
+    pointer-events: none;
+}
+
+.cert-header {
+    text-align: center;
+    margin-bottom: 65px;
+    position: relative;
+    z-index: 1;
+}
+
+.section-tag {
+    color: #a78bfa;
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.cert-header h2 {
+    font-size: 45px;
+    margin: 15px 0;
+    font-weight: 700;
+}
+
+.cert-header h2 span {
+    background: linear-gradient(90deg, #a78bfa, #38bdf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.cert-header p {
+    color: #9ca3af;
+    font-size: 16px;
+}
+
+/* Certificate Grid */
+
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Certificate Card */
+
+.cert-card {
+    background: linear-gradient(
+        145deg,
+        rgba(255,255,255,0.07),
+        rgba(255,255,255,0.02)
+    );
+
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 22px;
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    backdrop-filter: blur(15px);
+}
+
+/* Top accent line */
+
+.cert-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #a78bfa, #38bdf8);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.cert-card:hover::before {
+    transform: scaleX(1);
+}
+
+.cert-card:hover {
+    transform: translateY(-12px);
+    border-color: #8b5cf6;
+    box-shadow: 0 20px 45px rgba(108, 99, 255, 0.18);
+    background: rgba(255,255,255,0.06);
+}
+
+/* Icon */
+
+.cert-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: bold;
+    color: #a78bfa;
+    background: rgba(139, 92, 246, 0.15);
+    border: 1px solid rgba(139, 92, 246, 0.25);
+    margin-bottom: 25px;
+    transition: 0.4s;
+}
+
+.cert-card:hover .cert-icon {
+    transform: rotate(-8deg) scale(1.08);
+    background: rgba(139, 92, 246, 0.25);
+}
+
+.linux-icon {
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.12);
+}
+
+.web-icon {
+    color: #34d399;
+    background: rgba(52, 211, 153, 0.12);
+}
+
+.competition-icon {
+    font-size: 29px;
+    color: #fbbf24;
+    background: rgba(251, 191, 36, 0.12);
+}
+
+.extra-icon {
+    color: #fb7185;
+    background: rgba(251, 113, 133, 0.12);
+}
+
+/* Card Top */
+
+.cert-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.cert-num {
+    font-size: 11px;
+    color: #9ca3af;
+    letter-spacing: 1.5px;
+}
+
+.cert-status {
+    font-size: 11px;
+    color: #34d399;
+    background: rgba(52, 211, 153, 0.10);
+    padding: 6px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.comp-status {
+    color: #fbbf24;
+    background: rgba(251, 191, 36, 0.10);
+}
+
+/* Card Content */
+
+.cert-card h3 {
+    font-size: 23px;
+    margin-bottom: 14px;
+    color: #f9fafb;
+    font-weight: 600;
+}
+
+.cert-card p {
+    font-size: 14px;
+    color: #9ca3af;
+    line-height: 1.8;
+    min-height: 75px;
+}
+
+/* Tags */
+
+.cert-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.cert-tags span {
+    font-size: 11px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    color: #c4b5fd;
+    background: rgba(167, 139, 250, 0.10);
+    border: 1px solid rgba(167, 139, 250, 0.15);
+}
+
+/* Button */
+
+.cert-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    background: linear-gradient(90deg, #6d5dfc, #4f46e5);
+    transition: all 0.3s ease;
+    margin-top: 20px;
+}
+
+.cert-btn span {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.cert-btn:hover {
+    background: linear-gradient(90deg, #8b5cf6, #0ea5e9);
+    box-shadow: 0 8px 25px rgba(108, 99, 255, 0.3);
+}
+
+.cert-btn:hover span {
+    transform: translate(4px, -3px);
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+    .cert-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .certificate-section {
+        padding: 70px 6%;
+    }
+
+    .cert-header h2 {
+        font-size: 32px;
+    }
+
+    .cert-header p {
+        font-size: 14px;
+    }
+
+    .cert-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .cert-card {
+        padding: 25px;
+    }
+}
